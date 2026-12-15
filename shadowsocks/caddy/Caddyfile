@@ -1,9 +1,9 @@
-<domain.name>
+{$DOMAIN}
 {
 
   # see https://github.com/caddy-dns/cloudflare?tab=readme-ov-file#configuration
   tls {
-    dns cloudflare <cf-token>
+    dns cloudflare {$CF_TOKEN}
   }
 
   reverse_proxy /shadowsocks shadowsocks:443 {
